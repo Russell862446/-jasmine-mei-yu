@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.jimdofree.com	TRUE	/	FALSE	1999999999	__cf_bm	1OUW2Jwq.Y0MRUQVDKWuWaDe7lLCXbEVspnNCr_GNXM-1769868720-1.0.1.1-3.THsJtvH730sRrXqWwbaJgbo_eEWwzCUCvFdgMf9OSiKvTQbJwD1uXbXNEGHX4fOyU2FU8nws4YKwNGcPunpax23X.pC9nCT7yY.kqe8Zw
+russelljordan1.jimdofree.com	TRUE	/	FALSE	1999999999	SameSite	None
+russelljordan1.jimdofree.com	TRUE	/	FALSE	1999999999	PHPSESSID	428b7ac77c728c4aef030aa61e886930
+
